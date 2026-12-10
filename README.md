@@ -64,10 +64,3 @@ Place the MoNuSeg dataset in the `Dataset/` directory, then run:
 python -m src.stage1_preprocessing.run
 ```
 
-## Project Scope
-
-This project is developed for academic and educational purposes. It is not intended for clinical diagnosis.
-
-## Contributors
-
-Developed as a collaborative academic project.
