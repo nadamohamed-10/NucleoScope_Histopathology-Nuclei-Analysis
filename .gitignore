@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset - do not upload original data
+Dataset/
+**/__MACOSX/
+
+# macOS metadata
+.DS_Store
+._*
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,224 @@
+[
+    {
+        "image": "TCGA-18-5592-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 1.0,
+        "e_scale": 1.0
+    },
+    {
+        "image": "TCGA-21-5784-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5999430158862561,
+        "e_scale": 1.122677557123381
+    },
+    {
+        "image": "TCGA-21-5786-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6301898924996465,
+        "e_scale": 2.645242295366365
+    },
+    {
+        "image": "TCGA-38-6178-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6696746923478291,
+        "e_scale": 1.101888788990081
+    },
+    {
+        "image": "TCGA-49-4488-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5355231637998433,
+        "e_scale": 0.5533239547580533
+    },
+    {
+        "image": "TCGA-50-5931-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6533029111731192,
+        "e_scale": 0.8928107900239641
+    },
+    {
+        "image": "TCGA-A7-A13E-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5314421428717837,
+        "e_scale": 2.150682571346241
+    },
+    {
+        "image": "TCGA-A7-A13F-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6176280242207601,
+        "e_scale": 2.557203569524554
+    },
+    {
+        "image": "TCGA-AR-A1AK-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.7448041448995332,
+        "e_scale": 0.9561017789070821
+    },
+    {
+        "image": "TCGA-AR-A1AS-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6266288672680156,
+        "e_scale": 0.9936207862202059
+    },
+    {
+        "image": "TCGA-AY-A8YK-01A-01-TS1.tif",
+        "status": "success",
+        "h_scale": 0.5661394218069359,
+        "e_scale": 1.1664059509520082
+    },
+    {
+        "image": "TCGA-B0-5698-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6071135701148103,
+        "e_scale": 0.6947281461135809
+    },
+    {
+        "image": "TCGA-B0-5710-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6595323598220002,
+        "e_scale": 0.9868481351732171
+    },
+    {
+        "image": "TCGA-B0-5711-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5987685100082539,
+        "e_scale": 1.1441847999723276
+    },
+    {
+        "image": "TCGA-BC-A217-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.38874632266174874,
+        "e_scale": 1.3677912414162838
+    },
+    {
+        "image": "TCGA-CH-5767-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 1.0347028813449333,
+        "e_scale": 1.2789086678043056
+    },
+    {
+        "image": "TCGA-DK-A2I6-01A-01-TS1.tif",
+        "status": "success",
+        "h_scale": 0.5871575780940289,
+        "e_scale": 1.064695201790209
+    },
+    {
+        "image": "TCGA-E2-A14V-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.6825384901804259,
+        "e_scale": 1.2659762105394372
+    },
+    {
+        "image": "TCGA-E2-A1B5-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 1.0869749355941043,
+        "e_scale": 1.6422249975332754
+    },
+    {
+        "image": "TCGA-F9-A8NY-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.4692469961135637,
+        "e_scale": 0.6737800483634684
+    },
+    {
+        "image": "TCGA-FG-A87N-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5467858926058561,
+        "e_scale": 1.1059195836020321
+    },
+    {
+        "image": "TCGA-G2-A2EK-01A-02-TSB.tif",
+        "status": "success",
+        "h_scale": 0.6360762620825967,
+        "e_scale": 1.0657618083052909
+    },
+    {
+        "image": "TCGA-G9-6336-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 1.0347028813449333,
+        "e_scale": 1.2896098516799532
+    },
+    {
+        "image": "TCGA-G9-6348-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.9775308253010178,
+        "e_scale": 1.158583067589544
+    },
+    {
+        "image": "TCGA-G9-6356-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.8758800823081494,
+        "e_scale": 1.2380829216646614
+    },
+    {
+        "image": "TCGA-G9-6362-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 1.013527023878032,
+        "e_scale": 1.36781809185887
+    },
+    {
+        "image": "TCGA-G9-6363-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 1.5553970713048768,
+        "e_scale": 1.3554089916179963
+    },
+    {
+        "image": "TCGA-HE-7128-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.8071513043827135,
+        "e_scale": 1.1302929198517309
+    },
+    {
+        "image": "TCGA-HE-7129-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.739392758273311,
+        "e_scale": 0.8454966070091838
+    },
+    {
+        "image": "TCGA-HE-7130-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.7145035233323085,
+        "e_scale": 0.7736568583003405
+    },
+    {
+        "image": "TCGA-KB-A93J-01A-01-TS1.tif",
+        "status": "success",
+        "h_scale": 0.47439565493754543,
+        "e_scale": 1.1487470597982525
+    },
+    {
+        "image": "TCGA-MH-A561-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5884024512625446,
+        "e_scale": 1.069550668352163
+    },
+    {
+        "image": "TCGA-NH-A8F7-01A-01-TS1.tif",
+        "status": "success",
+        "h_scale": 0.5844845080202502,
+        "e_scale": 1.2328418531032852
+    },
+    {
+        "image": "TCGA-RD-A8N9-01A-01-TS1.tif",
+        "status": "success",
+        "h_scale": 0.4813984477761078,
+        "e_scale": 1.108223083382682
+    },
+    {
+        "image": "TCGA-UZ-A9PJ-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5855901938037338,
+        "e_scale": 0.7461387580476055
+    },
+    {
+        "image": "TCGA-UZ-A9PN-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.5762778223905153,
+        "e_scale": 1.2054793186780335
+    },
+    {
+        "image": "TCGA-XS-A8TJ-01Z-00-DX1.tif",
+        "status": "success",
+        "h_scale": 0.4659740484309304,
+        "e_scale": 0.7606971041345849
+    }
+]
