@@ -1,0 +1,2 @@
+image_id,candidate_id,pixel_dice,pixel_iou,pixel_precision,pixel_recall,pixel_f1,aji,instance_precision,instance_recall,instance_f1,mean_matched_iou,gt_instances,pred_instances,tp_instances,fp_instances,fn_instances
+TCGA-18-5592-01Z-00-DX1,h_raw_otsu_no_filter_no_morphology,0.7938088113597378,0.6581119302111612,0.8831234948023047,0.7209005439894886,0.7938088113597378,0.4088659559017076,0.2323529411764706,0.49375,0.316,0.6661556468227435,480,1020,237,783,243

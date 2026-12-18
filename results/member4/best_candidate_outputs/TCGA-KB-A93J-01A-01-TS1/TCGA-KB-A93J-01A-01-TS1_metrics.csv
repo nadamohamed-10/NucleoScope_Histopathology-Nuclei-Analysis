@@ -1,0 +1,2 @@
+image_id,candidate_id,pixel_dice,pixel_iou,pixel_precision,pixel_recall,pixel_f1,aji,instance_precision,instance_recall,instance_f1,mean_matched_iou,gt_instances,pred_instances,tp_instances,fp_instances,fn_instances
+TCGA-KB-A93J-01A-01-TS1,h_raw_otsu_no_filter_no_morphology,0.8837431305262302,0.7917022996175136,0.8520428933002607,0.917893331880584,0.8837431305262303,0.6793597730421149,0.8119015047879617,0.8533429187634796,0.8321065545040308,0.7868948148680113,1391,1462,1187,275,204

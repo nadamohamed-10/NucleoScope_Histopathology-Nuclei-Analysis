@@ -1,0 +1,91 @@
+"""Stage 4: Ground-truth XML masks, distance transform, watershed, evaluation, and visualization."""
+
+from .annotations import (
+    annotations_to_masks,
+    find_annotation_xml,
+    load_ground_truth_masks,
+    parse_monuseg_xml,
+    rasterize_polygon,
+    save_ground_truth_masks,
+)
+from .distance_transform import (
+    euclidean_distance_transform,
+    squared_euclidean_distance_transform,
+)
+from .evaluation import (
+    compute_aji,
+    dice_coefficient,
+    evaluate_instance_level,
+    evaluate_pixel_level,
+    evaluate_segmentation,
+    intersection_over_union,
+    match_instances,
+    pixel_precision_recall_f1,
+)
+from .pipeline import (
+    evaluate_handover_candidate,
+    export_stage4_outputs,
+    find_original_tissue_image,
+    list_stage1_image_ids,
+    load_member3_candidate_run,
+    load_member3_handover_manifest,
+    load_stage1_case,
+    preprocess_custom_rgb_image,
+    run_stages_2_to_4_on_case,
+)
+from .visualization import (
+    create_contour_overlay,
+    create_error_map,
+    extract_mask_contours,
+    plot_ground_truth_figure,
+    plot_stage4_report_figure,
+    render_watershed_mask_with_splits,
+)
+from .watershed import (
+    colorize_instances,
+    detect_nuclei_markers,
+    find_instance_boundaries,
+    marker_controlled_watershed,
+    relabel_contiguous,
+    watershed_segmentation,
+)
+
+__all__ = [
+    "annotations_to_masks",
+    "colorize_instances",
+    "compute_aji",
+    "create_contour_overlay",
+    "create_error_map",
+    "detect_nuclei_markers",
+    "dice_coefficient",
+    "euclidean_distance_transform",
+    "evaluate_handover_candidate",
+    "evaluate_instance_level",
+    "evaluate_pixel_level",
+    "evaluate_segmentation",
+    "export_stage4_outputs",
+    "extract_mask_contours",
+    "find_annotation_xml",
+    "find_instance_boundaries",
+    "find_original_tissue_image",
+    "intersection_over_union",
+    "list_stage1_image_ids",
+    "load_ground_truth_masks",
+    "load_member3_candidate_run",
+    "load_member3_handover_manifest",
+    "load_stage1_case",
+    "marker_controlled_watershed",
+    "match_instances",
+    "parse_monuseg_xml",
+    "pixel_precision_recall_f1",
+    "plot_ground_truth_figure",
+    "plot_stage4_report_figure",
+    "preprocess_custom_rgb_image",
+    "rasterize_polygon",
+    "relabel_contiguous",
+    "render_watershed_mask_with_splits",
+    "run_stages_2_to_4_on_case",
+    "save_ground_truth_masks",
+    "squared_euclidean_distance_transform",
+    "watershed_segmentation",
+]

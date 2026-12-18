@@ -1,0 +1,12 @@
+candidate_id,mean_pixel_dice,mean_pixel_iou,mean_pixel_precision,mean_pixel_recall,mean_member3_aji,mean_watershed_aji,mean_aji_gain,mean_member3_inst_f1,mean_watershed_inst_f1
+h_clahe_otsu_no_filter_no_morphology,0.72,0.5826,0.6368,0.9071,0.1225,0.4274,0.3048,0.137,0.4394
+h_raw_otsu_no_filter_no_morphology,0.8149,0.6906,0.8208,0.8168,0.3209,0.5422,0.2213,0.2873,0.5662
+rgb_gray_otsu_no_filter_no_morphology,0.6947,0.5518,0.6185,0.8869,0.0916,0.3776,0.2861,0.129,0.3894
+h_clahe_global128_no_filter_no_morphology,0.7568,0.6208,0.6798,0.8951,0.176,0.4732,0.2972,0.1695,0.4809
+h_clahe_adaptive31_offset8_no_filter_no_morphology,0.6198,0.4737,0.508,0.902,0.0739,0.3659,0.292,0.1189,0.3663
+h_clahe_otsu_median3_no_morphology,0.7223,0.5858,0.6385,0.9102,0.1198,0.4278,0.3079,0.1864,0.4447
+h_clahe_otsu_gaussian3_sigma0.8_no_morphology,0.723,0.5871,0.6405,0.9098,0.121,0.4306,0.3096,0.1803,0.4542
+h_clahe_otsu_no_filter_fill_holes,0.7148,0.5816,0.6258,0.9222,0.123,0.4203,0.2973,0.138,0.4836
+h_clahe_otsu_no_filter_opening3,0.7326,0.5951,0.6549,0.9014,0.1707,0.4375,0.2668,0.2396,0.4459
+h_clahe_otsu_no_filter_closing3,0.7139,0.5778,0.6238,0.9184,0.0764,0.4073,0.3309,0.1078,0.439
+h_clahe_otsu_no_filter_opening3_closing3,0.7301,0.5934,0.6477,0.9091,0.1073,0.4233,0.316,0.2049,0.4545
