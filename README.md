@@ -1,105 +1,115 @@
 # NucleoScope
 
-**A Digital Image Processing Framework for Stain Separation, Nuclei Segmentation, and Morphological Analysis in Histopathology Images.**
+NucleoScope is a classical digital image processing framework for
+histopathology nuclei analysis. It implements stain separation and
+normalization, filtering and texture analysis, threshold-based segmentation,
+marker-controlled watershed instance separation, ground-truth evaluation, and
+a Tkinter desktop GUI.
 
-## Overview
+## Features
 
-NucleoScope is a classical Digital Image Processing (DIP) project focused on analyzing H&E-stained histopathology images.
+- H&E stain deconvolution and fixed stain normalization
+- Contrast stretching, histogram equalization, and manual CLAHE
+- Gaussian and median filtering, Laplacian and unsharp sharpening
+- GLCM texture features
+- Otsu, global, and adaptive thresholding
+- Binary morphology and connected-component feature extraction
+- Exact 2D Euclidean distance transform and marker-controlled watershed
+- MoNuSeg XML ground-truth parsing
+- Pixel-level and instance-level evaluation
+- Live and saved-candidate GUI workflows
 
-The framework aims to process histopathology images through stain separation, image enhancement, nuclei segmentation, and morphological analysis.
+## Quick start
 
-## Project Objectives
+Requires Python 3.10 or newer.
 
-- Separate Hematoxylin and Eosin stain components.
-- Improve image quality and nuclei visibility.
-- Segment nuclei using classical image processing techniques.
-- Extract morphological characteristics of nuclei.
-- Evaluate segmentation performance using ground-truth annotations.
-
-## Dataset
-
-The project uses the MoNuSeg 2018 Training Dataset.
-
-Original dataset files are not included in this repository. Users should obtain the dataset from its official distribution source and place it inside the `Dataset/` directory.
-
-## Project Structure
-
-- `notebooks/`: Experimental notebooks.
-- `experiments/`: Reproducible experiment runners and candidate export helpers.
-- `src/`: Main implementation.
-- `tests/`: Testing scripts.
-- `results/`: Generated processing outputs.
-
-## Technologies
-
-- Python
-- NumPy
-- Pillow
-- Matplotlib
-- Jupyter Notebook
-
-## Current Progress
-
-### Stage 1 — Preprocessing, Stain Separation and Enhancement
-
-Implemented:
-- Image loading and validation.
-- RGB and optical density processing.
-- H&E stain separation.
-- Stain normalization.
-- Hematoxylin enhancement using CLAHE.
-- Batch processing of the 37 training images.
-
-### Stage 2 — Filtering and Texture Features
-
-Manual filtering and texture-analysis experiments are available under
-`src/stage2_filtering/` and `experiments/member2_experiments/`.
-
-### Stage 3 — Segmentation Experiments (Member 3)
-
-The manual segmentation implementation in `src/stage3_segmentation/` includes
-global, Otsu, and adaptive thresholding; morphology; connected-component
-labeling; and component feature extraction. The experiment code reuses
-Member 2's filtering functions rather than adding duplicate filters.
-
-Run the visual experiment notebook from the repository root:
-
-```bash
-jupyter notebook notebooks/Member3_Segmentation_Experiments.ipynb
-```
-
-The notebook compares input representations, thresholding, filtering,
-morphology, masks, connected-component labels, and extracted features using
-the project's actual `src/` functions.
-
-Candidate outputs for Member 4 are in
-`results/member3/candidate_handover_v1/`. The accompanying
-`processing_manifest.csv` maps each image and candidate to its settings and
-output files. The handover contains 11 candidate configurations across three
-representative images, with raw and cleaned binary masks, int32 component
-label maps, and feature tables.
-
-These are **unvalidated candidates, not a selected best pipeline**. No
-ground-truth accuracy metrics were used; component counts and foreground
-fractions are diagnostic summaries, not measures of segmentation quality.
-Pixel-level evaluation can use the binary masks. Instance-level evaluation
-requires individual nucleus labels after the instance-separation stage.
-
-For details on the candidate rationale, manifest fields, and limitations, see
-`MEMBER3_CANDIDATE_HANDOVER.md`.
-
-## Installation
-
-```bash
+```powershell
 git clone https://github.com/nadamohamed-10/NucleoScope_Histopathology-Nuclei-Analysis.git
 cd NucleoScope_Histopathology-Nuclei-Analysis
-
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-Place the MoNuSeg dataset in the `Dataset/` directory, then run:
+The project expects the MoNuSeg 2018 Training Data under:
 
-```bash
+```text
+Dataset/MoNuSeg 2018 Training Data/
+  Tissue Images/
+  Annotations/
+```
+
+Run the Stage 1 batch pipeline:
+
+```powershell
 python -m src.stage1_preprocessing.run
 ```
+
+Launch the end-to-end GUI:
+
+```powershell
+python -m src.gui.app
+```
+
+Run the tests:
+
+```powershell
+python -m pytest -q
+```
+
+## Project pipeline
+
+| Stage | Package | Responsibility |
+|---|---|---|
+| 1 | `src/stage1_preprocessing/` | Load images, normalize H&E stains, separate H and E channels, and enhance hematoxylin |
+| 2 | `src/stage2_filtering/` | Filter, sharpen, and calculate GLCM texture features |
+| 3 | `src/stage3_segmentation/` | Threshold, clean, label, and describe connected foreground regions |
+| 4 | `src/stage4_analysis/` | Separate touching nuclei, load MoNuSeg annotations, evaluate, visualize, and export |
+| GUI | `src/gui/app.py` | Non-blocking live processing, saved-candidate evaluation, and export |
+
+The Stage 3 output is a binary mask or connected-component label map; it does
+not, by itself, separate every touching nucleus. Stage 4 watershed processing
+uses the Stage 3 mask and the enhanced hematoxylin image to create individual
+nucleus instance labels.
+
+## Repository layout
+
+```text
+src/                         Main implementation
+experiments/                 Reproducible filtering and segmentation experiments
+notebooks/                   Jupyter notebooks for stages and evaluation
+tests/                       Pytest suite
+results/                     Generated manifests, masks, labels, figures, and metrics
+Dataset/                     MoNuSeg input images and XML annotations
+docs/PROJECT_DOCUMENTATION.md
+```
+
+## Important outputs
+
+- Stage 1: `results/stage1_preprocessing/`
+- Member 2 filtering and texture experiments: `results/member2/`
+- Member 3 11-candidate handover: `results/member3/candidate_handover_v1/`
+- Member 4 evaluations and figures: `results/member4/`
+- Member 4 candidate evaluation summary:
+  `results/member4/handover_evaluation_summary.csv`
+
+Saved Stage 3 label maps use `int32`, with `0` for background. Binary mask PNG
+files use `0` for background and `255` for foreground. Stage 4 instance labels
+use `int32`; when a PNG export is suitable, it is saved with `uint16` to avoid
+losing instance IDs in images with more than 255 nuclei.
+
+## Documentation and reports
+
+- [Full project documentation](docs/PROJECT_DOCUMENTATION.md)
+- [Member 2 implementation handover](MEMBER2_FINAL_HANDOVER.md)
+- [Member 3 candidate handover](MEMBER3_CANDIDATE_HANDOVER.md)
+- [Complete benchmark and GUI report](MEMBER4_FINAL_REPORT_AND_GUIDE.md)
+
+## Verified test status
+
+The complete suite was verified in this workspace:
+
+```text
+127 passed in 19.71s
+```
+
+The result was produced with `python -m pytest -q`.
 
